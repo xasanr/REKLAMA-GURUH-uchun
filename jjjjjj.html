@@ -1,0 +1,151 @@
+DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Reklama</title>
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#000;
+  font-family:Arial, sans-serif;
+}
+
+.card{
+  width:360px;
+  height:600px;
+  border-radius:24px;
+  background:radial-gradient(circle at top, #220000, #000);
+  box-shadow:0 0 40px #ff0000;
+  color:#fff;
+  padding:16px;
+  position:relative;
+  overflow:hidden;
+}
+
+.title{
+  font-size:24px;
+  text-align:center;
+  color:#ff4444;
+  text-shadow:0 0 12px red;
+  animation:glow 1.5s infinite alternate;
+}
+
+.slider{
+  margin-top:10px;
+  width:100%;
+  height:240px;
+  border-radius:16px;
+  overflow:hidden;
+  position:relative;
+  box-shadow:0 0 20px red;
+}
+
+.slider img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  position:absolute;
+  opacity:0;
+  animation:slide 12s infinite;
+}
+
+.slider img:nth-child(1){animation-delay:0s;}
+.slider img:nth-child(2){animation-delay:3s;}
+.slider img:nth-child(3){animation-delay:6s;}
+.slider img:nth-child(4){animation-delay:9s;}
+
+.price{
+  margin-top:10px;
+  font-size:30px;
+  text-align:center;
+  color:#ff2a2a;
+  animation:blink 1.2s infinite;
+}
+
+.info{
+  margin-top:6px;
+  font-size:14px;
+  color:#ffb3b3;
+  line-height:1.5;
+  text-align:center;
+}
+
+.phone{
+  margin-top:8px;
+  text-align:center;
+  font-size:18px;
+  color:#fff;
+  text-shadow:0 0 10px red;
+}
+
+.btn{
+  position:absolute;
+  bottom:16px;
+  left:16px;
+  right:16px;
+  padding:14px;
+  text-align:center;
+  background:linear-gradient(90deg,#ff0000,#ff4d4d);
+  border-radius:16px;
+  font-weight:bold;
+  letter-spacing:1px;
+  box-shadow:0 0 25px red;
+  animation:jump 1s infinite;
+}
+
+@keyframes slide{
+  0%{opacity:0;}
+  10%{opacity:1;}
+  25%{opacity:1;}
+  35%{opacity:0;}
+  100%{opacity:0;}
+}
+
+@keyframes glow{
+  from{text-shadow:0 0 6px red;}
+  to{text-shadow:0 0 20px red;}
+}
+
+@keyframes blink{
+  0%,100%{opacity:1;}
+  50%{opacity:.3;}
+}
+
+@keyframes jump{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-6px);}
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="title">REKLAMA GURUH</div>
+
+  <div class="slider">
+    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800&auto=format&fit=crop">
+    <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?q=80&w=800&auto=format&fit=crop">
+    <img src="https://images.unsplash.com/photo-1512499617640-c2f999018b72?q=80&w=800&auto=format&fit=crop">
+    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800&auto=format&fit=crop">
+  </div>
+
+  <div class="price">6 500 000 so'm</div>
+
+  <div class="info">
+    🔥 Eng zo'r takliflar faqat bizda<br>
+    🚚 Yetkazib berish bor<br>
+    💳 Bo'lib to'lash mumkin
+  </div>
+
+  <div class="phone">📞 +998 90 123 45 67</div>
+
+  <div class="btn">HOZIROQ YOZING</div>
+</div>
+
+</body>
+</html>
